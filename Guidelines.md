@@ -1,3 +1,5 @@
+**WARNING: these guidelines are now out of date. If you use them as an aid when making an icon for a pull request please don't be angry if we ask for changes which weren't mentioned here.
+
 # NUMIX CIRCLE GUIDELINES:
  
 ## ICON ANATOMY:
