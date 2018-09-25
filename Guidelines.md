@@ -1,11 +1,14 @@
-**WARNING: these guidelines are now out of date. If you use them as an aid when making an icon for a pull request please don't be angry if we ask for changes which weren't mentioned here.**
+When [adding a new icon](https://github.com/numixproject/numix-core/wiki/Contributing#making-icons) to our themes you must meet the following design guidelines at a minimum. They're currently in the process of being rewritten so bare with if it looks mess for now. You may be asked to make further changes if your design doesn't fit well with the rest of the theme, which will be assessed on a case by case basis.
 
-# NUMIX CIRCLE GUIDELINES:
- 
-## ICON ANATOMY:
-* Shadow layer - the dropshadow on the bottom right layer, don't touch it.
-* Base layer - the base circle with the colour gradient and the inset shadow on the bottom right. Don't touch the shadow, but tweak the gradient. The only time you can touch the shadow is if you have to move it to the symbol layer when you use fullscreen symbol. It's coordinates are x = 7,531, y = 1.
-* Symbol layer - the layer for all things symbol.
+## Icon Anatomy
+Each icon is split into four basic components:
+* **Base shadow** - the drop shadow of the baseplate. This should not be changed.
+* **Base plate** - the main shape on which the symbol is placed.
+* **Symbol shadow** - a shadow of the symbol layered below it.
+* **Symbol** - the key part of the icon which identifies which app it is for.
+
+### Circle Anatomy
+
  
 ## SYMBOLS:
 * User 24, 26 or 28 sized symbols and 30 or 32 sized symbols if they are circles.
