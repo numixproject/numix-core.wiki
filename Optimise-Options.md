@@ -1,4 +1,4 @@
-These are the Inkscape optimised SVG settings which we use as standard when adding icons to the repo:
+These are the Inkscape optimised SVG settings which we use as standard when adding icons to the repo. Pull requests which don't use these settings will not be accepted.
 
 ![inkscape](https://user-images.githubusercontent.com/7050624/27377172-81b5eec6-5674-11e7-94cd-44b9e001b4bc.png)
 
