@@ -21,7 +21,7 @@ The square baseplate is a 46px diameter square with 4px rounded corners, located
 
 
 ## Baseplate
-The shape or positioning of the baseplate should be not changed as part of the design process. However you do have to choose a colour which compliments those used in your symbol. This is applied as a linear gradient to the baseplate, varying from the top of the baseplate to the bottom. The top and bottom stop colours can differ only in lightness, with the top being 10L lighter than the bottom colour (achieve this using [HSL](https://en.wikipedia.org/wiki/HSL_and_HSV#Basic_principle) as the colour mode).
+The shape or positioning of the baseplate should be not changed as part of the design process. However you do have to choose a colour which compliments those used in your symbol. This is applied as a linear gradient to the baseplate, varying from the top of the baseplate to the bottom. The top and bottom stop colours can differ only in lightness, with the top being 10L lighter (4L lighter from Inkscape verion 1.0 on) than the bottom colour (achieve this using [HSL](https://en.wikipedia.org/wiki/HSL_and_HSV#Basic_principle) as the colour mode).
 
 
 ## Symbol
@@ -53,6 +53,6 @@ Avoid having a symbol which is simply a plain white shape. If you really have to
 
 
 ## Big No-Nos
-Don't use [strokes](https://developer.mozilla.org/en-US/docs/Web/SVG/Tutorial/Fills_and_Strokes) anywhere in your design. This SVG property is not universally implemented across Linux distributions and in particular can break the appearance of the theme with Qt based applications. Designs which looks like strokes are fine, provided they're implemented as paths.
+Don't use [strokes](https://developer.mozilla.org/en-US/docs/Web/SVG/Tutorial/Fills_and_Strokes) anywhere in your final design. This SVG property is not universally implemented across Linux distributions and in particular can break the appearance of the theme with Qt based applications. Designs which looks like strokes are fine, provided they're implemented as paths.
 
 Don't use [clipping or masking](https://developer.mozilla.org/en-US/docs/Web/SVG/Tutorial/Clipping_and_masking) to create any shapes you use. While it might seem an easier way to make shadows (that could be automated even) they're non-standard SVG features. Use will cause breakages across a wide variety of desktops and applications.
