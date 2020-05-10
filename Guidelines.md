@@ -21,7 +21,7 @@ The square baseplate is a 46px diameter square with 4px rounded corners, located
 
 
 ## Baseplate
-The shape or positioning of the baseplate should be not changed as part of the design process. However you do have to choose a colour which compliments those used in your symbol. This is applied as a linear gradient to the baseplate, varying from the top of the baseplate to the bottom. The top and bottom stop colours can differ only in lightness, with the top being 10L lighter (4L lighter from Inkscape verion 1.0 on) than the bottom colour (achieve this using [HSL](https://en.wikipedia.org/wiki/HSL_and_HSV#Basic_principle) as the colour mode).
+The shape or positioning of the baseplate should be not changed as part of the design process. However you do have to choose a colour which compliments those used in your symbol. This is applied as a linear gradient to the baseplate, varying from the top of the baseplate to the bottom. The top and bottom stop colours can differ only in lightness, with the top being 10L lighter (4L lighter from Inkscape version 1.0 on) than the bottom colour (achieve this using [HSL](https://en.wikipedia.org/wiki/HSL_and_HSV#Basic_principle) as the colour mode).
 
 
 ## Symbol
