@@ -32,6 +32,8 @@ If the symbol is a perfect square (or close to) it should have a 24px diameter. 
 
 Always check how the icon looks when viewed at 48px & 96px to assess for optical illusions. Often symbols of unusual shape (e.g. triangles) will look off centre and may need adjusted positioning. This also can differ between circle and square so be sure to check both.
 
+_Something something isometric camera. TODO: write this paragraph._
+
 All straight lines and preferably most other shapes should be aligned to the pixel grid, ensuring they're not blurry when viewed at 48px and 96px. You may want to check if they're still aligned when viewed at other sizes but this is not a requirement.
 
 #### Design
