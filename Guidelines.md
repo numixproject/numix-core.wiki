@@ -39,7 +39,9 @@ All straight lines and preferably most other shapes should be aligned to the pix
 #### Design
 Try and adapt the original icon of the app to the Numix style, rather than coming up with one from scratch. This means the icon stays recognisable but also alleviates the need for too much creative thinking. We make exceptions for this in cases where the original icon is unsuited for adaption and instead ask for an original (but still descriptive of the apps use) design.
 
-Avoid using a symbols that are a single solid shape, instead using multiple shapes of different colours to construct your design. These shapes should form a symbol that's quasi flat when possible. Using an existing Numix icon as a building block to make yours is perfectly acceptable and encouraged for new contributors.
+Avoid using a symbols that are a single solid shape, instead using multiple shapes of different colours to construct your design. These shapes should form a symbol that's quasi flat when possible. At the same time, avoid making the symbol too complicated; Numix icons aren't designed with detail in mind. We do sometimes make an exception, [particularly for game icons](https://github.com/numixproject/numix-core/pull/5145), but you shouldn't be using hundreds upon hundreds of nodes to create the design.
+
+Using an existing Numix icon as a building block to make yours is perfectly acceptable and encouraged for new contributors.
 
 
 ## Shadows
