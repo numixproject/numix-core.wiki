@@ -21,6 +21,6 @@ The table below shows all the tags currently in use.
 
 `$TAG`             | Example           | Description
 :----------------: | :---------------: | :----------
-`world-baseplate-` | [world-baseplate] | A detailed world map often used by browsers and map software. This design is being [phased out](https://github.com/numixproject/numix-core/issues/5153) due to its complexity.
+`world_baseplate` | [world-baseplate] | A detailed world map often used by browsers and map software. This design is being [phased out](https://github.com/numixproject/numix-core/issues/5153) due to its complexity.
 
 [world-baseplate]: https://github.com/numixproject/numix-core/blob/master/icons/circle/48/web-browser.svg
