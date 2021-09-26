@@ -17,7 +17,7 @@ tags.py --clean
 
 ## Available Tags
 
-The table below shows all the tags currently in use.
+When adding a new tag make sure to name it using underscores for spaces and to add it to the table below of all available tags.
 
 `$TAG`             | Example           | Description
 :----------------: | :---------------: | :----------
