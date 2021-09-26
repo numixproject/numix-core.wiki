@@ -2,14 +2,14 @@ Icon tags are a property located in [data.json](https://github.com/numixproject/
 
 ## Usage
 
-To use simply run
+Numix Core comes with a [script](https://github.com/numixproject/numix-core/blob/master/icons/tags.py) for collecting all the icons that use the same tag together. To use simply run
 
 
 ```sh
 tags.py --tag $TAG
 ```
 
-will collect all the icons tagged `$TAG` into a directory called `tag.$TAG` where they can be modified and copied back into there associated theme folders. Running with 
+will copy all the icons tagged `$TAG` into a directory called `tag.$TAG` where they can be modified and copied back into there associated theme folders. Running with 
 
 ```sh
 tags.py --clean
