@@ -1,7 +1,49 @@
-These are the Inkscape optimised SVG settings which we use as standard when adding icons to the repo. Pull requests which don't use these settings will not be accepted.
+These are the Inkscape settings to use when saving a file as an optimised SVG, reducing filesize and making it consistent with other icons in repo. These settings have been carefully selected so as not to mess with [librsvg](https://gitlab.gnome.org/GNOME/librsvg) (used by GNOME) and [SVG Tiny](https://dev.w3.org/SVG/profiles/1.2T/publish/index.html) (used by KDE). Pull requests which don't use these settings will not be accepted.
 
-![inkscape](https://user-images.githubusercontent.com/7050624/27377172-81b5eec6-5674-11e7-94cd-44b9e001b4bc.png)
+## Options
 
-![inkscape2](https://user-images.githubusercontent.com/7050624/27377849-7795b6cc-5676-11e7-93c7-8b7fceabd0d3.png)
+Number of significant digits for coordinates: **3**
 
-![inkscape3](https://user-images.githubusercontent.com/7050624/27377856-7afa5020-5676-11e7-93ae-d857b38988ec.png)
+- [x] Shorten colour values
+- [ ] Convert CSS attributes to XML attributes
+<!-- -->
+- [x] Collapse groups
+- [x] Create groups of similar attributes
+<!-- -->
+- [ ] Keep editor data
+- [ ] Keep unreferenced definitions
+<!-- -->
+- [x] Work around renderer bugs
+
+## SVG Output
+
+### Document Options
+
+- [x] Remove the XML declaration
+- [x] Remove metadata
+- [x] Remove comments
+- [ ] Embed raster images
+- [ ] Enable viewboxing
+
+### Pretty-printing
+
+- [x] Format output with line-breaks and indentation
+
+Indentation characters: **space**
+
+Depth of indentation: `1`
+
+- [ ] Strip the "xml:space" attribute from the root SVG element
+
+## IDs
+
+- [x] Remove unused IDs
+- [ ] Shorten IDs
+
+Prefix shortened IDs with:
+
+- [x] Preserve manually created IDs not ending with digits
+
+Preserve the following IDs:
+
+Preserve IDs starting with:
