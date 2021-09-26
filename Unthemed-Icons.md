@@ -20,4 +20,4 @@ Another mistake developers sometimes make is creating an icon with an invalid na
 
 ## Icon Requests
 
-Maybe we just don't have your icon in our theme! Please [open an issue](https://github.com/numixproject/numix-core/issues/new/choose) using the relevant issue template. When filing your request please be respectful, patient, and remember that Circle development is done solely on the back of donations.
+Maybe we just don't have your icon in our theme! Please [open an issue](https://github.com/numixproject/numix-core/issues/new/choose) using the relevant issue template. When filing your request please be respectful, patient, and remember that development is done solely by volunteers.
