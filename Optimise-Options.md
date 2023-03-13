@@ -8,7 +8,7 @@ Number of significant digits for coordinates: **3**
 - [ ] Convert CSS attributes to XML attributes
 <!-- -->
 - [x] Collapse groups
-- [x] Create groups of similar attributes
+- [ ] Create groups of similar attributes
 <!-- -->
 - [ ] Keep editor data
 - [ ] Keep unreferenced definitions
@@ -33,7 +33,7 @@ Indentation characters: **space**
 
 Depth of indentation: `1`
 
-- [ ] Strip the "xml:space" attribute from the root SVG element
+- [x] Strip the "xml:space" attribute from the root SVG element
 
 ## IDs
 
